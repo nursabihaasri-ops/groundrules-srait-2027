@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Lengkap Ground Rules SRAIT 2027</title>
+  <style>
+    :root {
+      --hijau: #0f6b4e;
+      --hijau-gelap: #084432;
+      --biru: #0b6fa4;
+      --emas: #c99a2e;
+      --latar: #f5f7f6;
+      --kad: #ffffff;
+      --teks: #1b2420;
+      --pudina: #e6f2ed;
+      --sempadan: #d8e2dd;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--latar);
+      color: var(--teks);
+      line-height: 1.55;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--hijau-gelap), var(--hijau));
+      color: #fff;
+      padding: 24px 20px;
+      border-bottom: 4px solid var(--emas);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hero-top {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo-box {
+      width: 78px;
+      height: 78px;
+      background: #fff;
+      border-radius: 14px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .hero h1 {
+      margin: 0 0 4px;
+      font-size: clamp(1.35rem, 2.8vw, 2rem);
+    }
+
+    .hero p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+
+    .toolbar {
+      background: var(--kad);
+      border-bottom: 1px solid var(--sempadan);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .toolbar-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 1px solid var(--sempadan);
+      background: #fff;
+      color: var(--teks);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    button.pdf-btn {
+      background: var(--biru);
+      color: #fff;
+      border-color: var(--biru);
+    }
+
+    button.active-tab {
+      background: var(--hijau-gelap);
+      color: #fff;
+      border-color: var(--hijau-gelap);
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 18px 0 12px;
+      align-items: center;
+    }
+
+    .search-bar input {
+      flex: 1 1 280px;
+      padding: 10px 14px;
+      border: 1px solid var(--sempadan);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+
+    .filter-chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      background: #fff;
+      border: 1px solid var(--sempadan);
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--hijau);
+      color: #fff;
+      border-color: var(--hijau);
+    }
+
+    .grid-rules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .rule-card {
+      background: var(--kad);
+      border: 1px solid var(--sempadan);
+      border-top: 5px solid var(--hijau);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .rule-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--hijau);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .rule-card h3 {
+      margin: 4px 0 8px;
+      font-size: 1.08rem;
+    }
+
+    .rule-card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .rule-card li {
+      margin-bottom: 5px;
+    }
+
+    .section-box {
+      background: var(--kad);
+      border: 1px solid var(--sempadan);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .attire-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .attire-card {
+      border: 1px solid var(--sempadan);
+      border-radius: 12px;
+      padding: 12px;
+      background: #fafcfb;
+    }
+
+    .attire-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      border: 1px solid var(--sempadan);
+    }
+
+    .attire-card h4 {
+      margin: 10px 0 4px;
+      font-size: 1rem;
+      color: var(--hijau-gelap);
+    }
+
+    .attire-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #44504a;
+    }
+
+    .admin-panel {
+      display: none;
+      background: #fff9ec;
+      border: 1px solid #e6c675;
+      border-left: 6px solid var(--emas);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 24px;
+    }
+
+    .admin-panel.visible { display: block; }
+
+    .poster-flowchart { display: none; }
+    body.view-poster .rules-view { display: none; }
+    body.view-poster .poster-flowchart { display: block; }
+
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .flow-step {
+      position: relative;
+      background: var(--pudina);
+      border: 1.5px solid #9ec8b6;
+      border-left: 5px solid var(--hijau);
+      border-radius: 12px;
+      padding: 13px 14px;
+    }
+
+    .flow-step .step-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--hijau-gelap);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .flow-step strong {
+      display: block;
+      color: var(--hijau-gelap);
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .flow-step p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #213029;
+    }
+
+    .flow-step::after {
+      content: "→";
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-weight: 700;
+      color: var(--hijau);
+      background: var(--kad);
+      border-radius: 999px;
+      padding: 0 3px;
+    }
+
+    @media (max-width: 700px) {
+      .flow-step::after { display: none; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 16px 34px;
+      color: #55615b;
+      font-size: 0.88rem;
+    }
+
+    @media print {
+      .toolbar, .search-bar, .filter-chips, .no-print { display: none !important; }
+      body { background: #fff; }
+
+      body:not(.view-poster) .rules-view { display: block !important; }
+      body:not(.view-poster) .poster-flowchart { display: none !important; }
+
+      body.view-poster .rules-view { display: none !important; }
+      body.view-poster .poster-flowchart { display: block !important; }
+
+      .rule-card, .section-box, .attire-card, .flow-step {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      @page { size: A4 portrait; margin: 10mm; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-top">
+      <div class="logo-box">
+        <img src="LOGO_SRAIT_hitam-removebg-preview.png" alt="Logo SRAIT" />
+      </div>
+      <div>
+        <h1>Panduan Lengkap Ground Rules SRAIT 2027</h1>
+        <p>Sekolah Rendah Islam Al-Irsyad Tanjung Lumpur &bull; Rujukan Murid Tahun 1–6</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="container toolbar-row">
+      <div class="btn-group">
+        <button id="tabRules" class="active-tab" onclick="setView('rules')">Peraturan (1–14)</button>
+        <button id="tabPoster" onclick="setView('poster')">Poster &amp; Carta Alir</button>
+      </div>
+      <div class="btn-group">
+        <button id="btnAdmin" onclick="toggleAdmin()">Mod Guru / Admin: TUTUP</button>
+        <button class="pdf-btn" onclick="window.print()">Muat Turun PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="adminPanel" class="admin-panel" aria-label="Catatan Guru dan Admin">
+      <h3>Catatan Rujukan Guru / Admin</h3>
+      <ul>
+        <li><strong>Telefon bimbit:</strong> Tidak dibenarkan dibawa murid; jika kecemasan, urusan melalui pejabat/guru bertugas.</li>
+        <li><strong>Semakan aurat &amp; kekemasan:</strong> Tudung labuh menutup siku di sisi dan bahagian perut di hadapan; anak tudung penuh; handsock wajib untuk Banat Tahun 3–6; pin/kerongsang solat disediakan.</li>
+        <li><strong>Pemantauan dulang &amp; kantin:</strong> Ikut jadual giliran basuh dulang serta pengawasan rapi semasa makan tengah hari.</li>
+      </ul>
+    </section>
+
+    <div class="search-bar">
+      <input id="searchInput" type="search" placeholder="Cari peraturan (contoh: wuduk, dulang, tangga, TKRSM, handsock)..." oninput="renderRules()" />
+    </div>
+
+    <div class="filter-chips" id="filterChips">
+      <span class="chip active" data-cat="all" onclick="setCat('all', this)">Semua</span>
+      <span class="chip" data-cat="rutin" onclick="setCat('rutin', this)">Harian &amp; Rutin</span>
+      <span class="chip" data-cat="adab" onclick="setCat('adab', this)">Ibadah &amp; Adab</span>
+      <span class="chip" data-cat="makan" onclick="setCat('makan', this)">Makan &amp; Jual Beli</span>
+      <span class="chip" data-cat="pakaian" onclick="setCat('pakaian', this)">Etika &amp; Pakaian</span>
+    </div>
+
+    <section class="rules-view">
+      <div id="rulesGrid" class="grid-rules"></div>
+
+      <section class="section-box">
+        <h2>Etika Pemakaian &amp; Label Uniform SRAIT 2027</h2>
+        <p>Pastikan nama fail gambar di folder sama sepadan (termasuk sambungan <code>.jpeg</code> atau <code>.jpg</code>).</p>
+        <div class="attire-grid">
+          <div class="attire-card">
+            <img src="etika-tkrsm-2027.jpeg" alt="Etika Uniform TKRSM SRAIT 2027" />
+            <h4>Uniform TKRSM (Tahun 4–6 &bull; Rabu)</h4>
+            <p>Syabab/Aulad &amp; Fatayat/Banat (Aktiviti &amp; No. 3), tudung labuh menutup siku dan perut, kasut &amp; stoking hitam.</p>
+          </div>
+          <div class="attire-card">
+            <img src="etika-harian-pj.jpeg" alt="Etika Pakaian Harian dan PJ SRAIT 2027" />
+            <h4>Pakaian Harian &amp; PJ</h4>
+            <p>Aulad: baju biru tidak dimasukkan (<em>untucked</em>), baju PJ ungu dimasukkan (<em>tucked in</em>). Banat: anak tudung penuh, handsock wajib (Tahun 3–6), pin solat.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="poster-flowchart section-box">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px; flex-wrap:wrap;">
+        <img src="LOGO_SRAIT_hitam-removebg-preview.png" alt="Logo SRAIT" style="width:60px; height:60px; object-fit:contain;" />
+        <div>
+          <h2 style="margin:0;">Poster Carta Alir Lengkap Ground Rules SRAIT 2027 (1–14)</h2>
+          <p style="margin:0; color:#44504a;">Rujukan cetakan poster kelas &amp; eksport PDF (Tahun 1–6).</p>
+        </div>
+      </div>
+
+      <div class="flow-grid">
+        <div class="flow-step">
+          <span class="step-badge">Langkah 1</span>
+          <strong>Adab Hadir ke Sekolah</strong>
+          <p>Hadir kemas &rarr; Turun berhati-hati &rarr; Salam guru bertugas.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 2</span>
+          <strong>Adab Menghadiri Perhimpunan</strong>
+          <p>Beratur lurus &amp; senyap &rarr; Berdiri tegak &rarr; Aminkan doa.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 3</span>
+          <strong>Adab Kasut &amp; Barang Peribadi</strong>
+          <p>Susun di rak berlabel &rarr; Pastikan nama pada kasut &amp; botol air.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 4</span>
+          <strong>Adab Penggunaan Tangga &amp; Koridor</strong>
+          <p>Laluan sehala &rarr; Dilarang berlari &rarr; Banat di belakang Aulad.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 5</span>
+          <strong>Adab Bilik Khas</strong>
+          <p>Masuk/keluar dengan izin guru &rarr; Pulangkan peralatan kemas.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 6</span>
+          <strong>Adab Tandas</strong>
+          <p>Pam selepas guna &rarr; Lantai kering &rarr; Buang sampah ke tong.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 7</span>
+          <strong>Adab Berwuduk</strong>
+          <p>Jimat air &rarr; Elak memercik &rarr; Jaga aurat &amp; pakaian.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 8</span>
+          <strong>Adab Solat Berjemaah</strong>
+          <p>Pin/brooch &amp; handsock siap &rarr; Saf lurus &rarr; Solat khusyuk.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 9</span>
+          <strong>Adab Makan Pagi</strong>
+          <p>Beratur giliran &rarr; Duduk di tempat makan ditetapkan &rarr; Bersihkan tempat makan.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 10</span>
+          <strong>Jual Beli &amp; Urusan Wang</strong>
+          <p>Saluran sah sahaja &rarr; Wang secukupnya &rarr; Jaga dompet.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 11</span>
+          <strong>Makan Tengah Hari &amp; Rutin Dulang</strong>
+          <p>Doa makan &rarr; Bersihkan sisa &rarr; Basuh &amp; susun dulang ikut giliran.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 12</span>
+          <strong>Adab Sosial &amp; Hormat-Menghormati</strong>
+          <p>Bahasa sopan &rarr; Tiada ejekan, pergaduhan, atau buli.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 13</span>
+          <strong>Adab Kebersihan Alam Sekitar</strong>
+          <p>Jika nampak sampah, kutip &rarr; Jaga kelas &amp; harta sekolah.</p>
+        </div>
+        <div class="flow-step">
+          <span class="step-badge">Langkah 14</span>
+          <strong>Adab Pakaian dan Kekemasan</strong>
+          <p>Harian, PJ &amp; TKRSM patuh aurat &rarr; Tiada barang larangan/mekap/barang kemas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Sekolah Rendah Islam Al-Irsyad Tanjung Lumpur (SRAIT) &bull; Ground Rules 2027
+  </footer>
+
+  <script>
+    const RULES = [
+      { no: 1, title: "Adab Hadir ke Sekolah", cat: "rutin", items: ["Hadir sebelum waktu ditetapkan dalam keadaan kemas.", "Turun kenderaan dengan berhati-hati dan ucapkan salam kepada guru bertugas."] },
+      { no: 2, title: "Adab Menghadiri Perhimpunan", cat: "adab", items: ["Beratur lurus dan senyap mengikut kelas/tahun.", "Berdiri tegak, menumpukan perhatian, serta mengaminkan doa dengan tertib."] },
+      { no: 3, title: "Adab Kasut & Barang Peribadi", cat: "rutin", items: ["Susun kasut di rak mengikut label kelas/kumpulan.", "Labelkan nama pada kasut, botol air, dan alat tulis."] },
+      { no: 4, title: "Adab Penggunaan Tangga & Koridor", cat: "rutin", items: ["Ikut laluan sehala; dilarang berlari atau memotong barisan.", "Banat berjalan di belakang Aulad bagi menjaga adab dan ikhtilat."] },
+      { no: 5, title: "Adab Bilik Khas", cat: "adab", items: ["Masuk dan keluar hanya dengan kebenaran/iringan guru.", "Jaga peralatan serta kembalikan ke tempat asal."] },
+      { no: 6, title: "Adab Tandas", cat: "adab", items: ["Pam selepas guna dan pastikan lantai kering.", "Buang tisu/sampah ke dalam tong yang disediakan."] },
+      { no: 7, title: "Adab Berwuduk", cat: "adab", items: ["Gunakan air secara berhemah dan elak memercikkan air.", "Pastikan aurat dan pakaian terjaga selepas selesai."] },
+      { no: 8, title: "Adab Solat Berjemaah", cat: "adab", items: ["Sediakan kelengkapan solat (termasuk pin/brooch tudung & handsock).", "Luruskan saf dan kekalkan khusyuk sepanjang solat."] },
+      { no: 9, title: "Adab Makan Pagi", cat: "makan", items: ["Beratur mengikut giliran tanpa berebut.", "Duduk di tempat makan yang ditetapkan dan bersihkan tempat makan selepas selesai."] },
+      { no: 10, title: "Jual Beli & Urusan Wang", cat: "makan", items: ["Urusan jual beli hanya melalui saluran yang dibenarkan sekolah.", "Bawa wang secukupnya sahaja dan jaga keselamatan dompet."] },
+      { no: 11, title: "Makan Tengah Hari & Rutin Dulang", cat: "makan", items: ["Baca doa sebelum dan selepas makan.", "Laksanakan langkah pembersihan dan giliran basuh dulang mengikut jadual."] },
+      { no: 12, title: "Adab Sosial & Hormat-Menghormati", cat: "adab", items: ["Gunakan bahasa yang sopan terhadap guru, staf, dan rakan.", "Elakkan ejekan, pergaduhan, atau buli dalam apa jua bentuk."] },
+      { no: 13, title: "Adab Kebersihan Alam Sekitar", cat: "rutin", items: ["Jika nampak sampah, kutip.", "Amalkan kebersihan kelas, kawasan sekolah, dan tidak merosakkan harta benda sekolah."] },
+      { no: 14, title: "Adab Pakaian dan Kekemasan", cat: "pakaian", items: ["Patuhi etika pakaian harian, PJ, dan TKRSM (termasuk labuh tudung, anak tudung penuh, handsock & pin solat).", "Dilarang membawa kad gambar artis, barang berbahaya, wang berlebihan, barang kemas bernilai, atau mekap ke sekolah."] }
+    ];
+
+    let activeCat = "all";
+    let adminOpen = false;
+
+    function setCat(cat, el) {
+      activeCat = cat;
+      document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+      el.classList.add("active");
+      renderRules();
+    }
+
+    function renderRules() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const grid = document.getElementById("rulesGrid");
+      const filtered = RULES.filter(r => {
+        const matchCat = activeCat === "all" || r.cat === activeCat;
+        const text = (r.no + " " + r.title + " " + r.items.join(" ")).toLowerCase();
+        return matchCat && (!q || text.includes(q));
+      });
+
+      grid.innerHTML = filtered.map(r => `
+        <article class="rule-card">
+          <div class="rule-num">Peraturan ${r.no}</div>
+          <h3>${r.no}. ${r.title}</h3>
+          <ul>${r.items.map(i => `<li>${i}</li>`).join("")}</ul>
+        </article>
+      `).join("") || "<p>Tiada peraturan sepadan dengan carian.</p>";
+    }
+
+    function setView(mode) {
+      const isPoster = mode === "poster";
+      document.body.classList.toggle("view-poster", isPoster);
+      document.getElementById("tabRules").classList.toggle("active-tab", !isPoster);
+      document.getElementById("tabPoster").classList.toggle("active-tab", isPoster);
+    }
+
+    function toggleAdmin() {
+      adminOpen = !adminOpen;
+      document.getElementById("adminPanel").classList.toggle("visible", adminOpen);
+      document.getElementById("btnAdmin").textContent =
+        "Mod Guru / Admin: " + (adminOpen ? "BUKA" : "TUTUP");
+    }
+
+    renderRules();
+  </script>
+</body>
+</html>
