@@ -24,32 +24,33 @@
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       background: var(--latar);
       color: var(--teks);
-      line-height: 1.55;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
     }
 
     header.hero {
       background: linear-gradient(135deg, var(--hijau-gelap), var(--hijau));
       color: #fff;
-      padding: 24px 20px;
+      padding: 20px 16px;
       border-bottom: 4px solid var(--emas);
     }
 
     .container {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 0 16px;
+      padding: 0 14px;
     }
 
     .hero-top {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
       flex-wrap: wrap;
     }
 
     .logo-box {
-      width: 78px;
-      height: 78px;
+      width: 72px;
+      height: 72px;
       background: #fff;
       border-radius: 14px;
       padding: 6px;
@@ -67,19 +68,19 @@
 
     .hero h1 {
       margin: 0 0 4px;
-      font-size: clamp(1.35rem, 2.8vw, 2rem);
+      font-size: clamp(1.25rem, 3.5vw, 1.95rem);
     }
 
     .hero p {
       margin: 0;
       opacity: 0.92;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
     .toolbar {
       background: var(--kad);
       border-bottom: 1px solid var(--sempadan);
-      padding: 14px 0;
+      padding: 12px 0;
       position: sticky;
       top: 0;
       z-index: 20;
@@ -103,11 +104,17 @@
       border: 1px solid var(--sempadan);
       background: #fff;
       color: var(--teks);
-      padding: 9px 14px;
+      padding: 9px 13px;
       border-radius: 8px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
+      min-height: 40px;
+    }
+
+    button:focus-visible {
+      outline: 3px solid var(--emas);
+      outline-offset: 2px;
     }
 
     button.pdf-btn {
@@ -122,34 +129,45 @@
       border-color: var(--hijau-gelap);
     }
 
+    .controls-wrap {
+      margin: 16px 0 18px;
+    }
+
     .search-bar {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
-      margin: 18px 0 12px;
+      margin-bottom: 12px;
       align-items: center;
     }
 
     .search-bar input {
-      flex: 1 1 280px;
+      flex: 1 1 260px;
+      min-height: 44px;
       padding: 10px 14px;
       border: 1px solid var(--sempadan);
       border-radius: 8px;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       background: #fff;
+    }
+
+    .search-bar input:focus-visible {
+      outline: 3px solid var(--emas);
+      outline-offset: 1px;
     }
 
     .filter-chips {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
     }
 
     .chip {
-      padding: 6px 12px;
+      padding: 7px 13px;
+      min-height: 36px;
       border-radius: 999px;
       font-size: 0.85rem;
+      font-weight: 600;
       background: #fff;
       border: 1px solid var(--sempadan);
       cursor: pointer;
@@ -163,9 +181,9 @@
 
     .grid-rules {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .rule-card {
@@ -177,7 +195,7 @@
     }
 
     .rule-num {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--hijau);
       text-transform: uppercase;
@@ -186,7 +204,8 @@
 
     .rule-card h3 {
       margin: 4px 0 8px;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
+      color: var(--hijau-gelap);
     }
 
     .rule-card ul {
@@ -195,20 +214,21 @@
     }
 
     .rule-card li {
-      margin-bottom: 5px;
+      margin-bottom: 6px;
+      font-size: 0.93rem;
     }
 
     .section-box {
       background: var(--kad);
       border: 1px solid var(--sempadan);
       border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 24px;
+      padding: 18px;
+      margin-bottom: 22px;
     }
 
     .attire-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 16px;
       margin-top: 12px;
     }
@@ -240,17 +260,29 @@
       color: #44504a;
     }
 
+    .img-fallback {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: #8a5300;
+      background: #fff7e6;
+      border: 1px solid #f0cf88;
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: none;
+    }
+
     .admin-panel {
       display: none;
       background: #fff9ec;
       border: 1px solid #e6c675;
       border-left: 6px solid var(--emas);
       border-radius: 12px;
-      padding: 18px;
-      margin-bottom: 24px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
     }
 
     .admin-panel.visible { display: block; }
+    body.view-poster .admin-panel { display: none !important; }
 
     .poster-flowchart { display: none; }
     body.view-poster .rules-view { display: none; }
@@ -258,13 +290,12 @@
 
     .flow-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
       margin-top: 14px;
     }
 
     .flow-step {
-      position: relative;
       background: var(--pudina);
       border: 1.5px solid #9ec8b6;
       border-left: 5px solid var(--hijau);
@@ -274,7 +305,7 @@
 
     .flow-step .step-badge {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: #fff;
       background: var(--hijau-gelap);
@@ -296,32 +327,28 @@
       color: #213029;
     }
 
-    .flow-step::after {
-      content: "→";
-      position: absolute;
-      right: -12px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-weight: 700;
-      color: var(--hijau);
-      background: var(--kad);
-      border-radius: 999px;
-      padding: 0 3px;
-    }
-
-    @media (max-width: 700px) {
-      .flow-step::after { display: none; }
-    }
-
     footer {
       text-align: center;
-      padding: 22px 16px 34px;
+      padding: 20px 14px 32px;
       color: #55615b;
       font-size: 0.88rem;
     }
 
+    @media (max-width: 640px) {
+      .toolbar-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-group button {
+        flex: 1 1 auto;
+      }
+      .grid-rules, .flow-grid, .attire-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media print {
-      .toolbar, .search-bar, .filter-chips, .no-print { display: none !important; }
+      .toolbar, .controls-wrap, .admin-panel, .no-print { display: none !important; }
       body { background: #fff; }
 
       body:not(.view-poster) .rules-view { display: block !important; }
@@ -343,7 +370,12 @@
   <header class="hero">
     <div class="container hero-top">
       <div class="logo-box">
-        <img src="LOGO_SRAIT_hitam-removebg-preview.png" alt="Logo SRAIT" />
+        <img
+          src="LOGO_SRAIT_hitam-removebg-preview.png"
+          alt="Logo SRAIT"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='inline';"
+        />
+        <span id="logoFallback" style="display:none; font-weight:700; font-size:0.78rem; color:#084432; text-align:center;">SRAIT</span>
       </div>
       <div>
         <h1>Panduan Lengkap Ground Rules SRAIT 2027</h1>
@@ -354,37 +386,46 @@
 
   <div class="toolbar">
     <div class="container toolbar-row">
-      <div class="btn-group">
-        <button id="tabRules" class="active-tab" onclick="setView('rules')">Peraturan (1–14)</button>
-        <button id="tabPoster" onclick="setView('poster')">Poster &amp; Carta Alir</button>
+      <div class="btn-group" role="tablist" aria-label="Mod Paparan">
+        <button id="tabRules" type="button" class="active-tab" onclick="setView('rules')">Peraturan (1–14)</button>
+        <button id="tabPoster" type="button" onclick="setView('poster')">Poster &amp; Carta Alir</button>
       </div>
       <div class="btn-group">
-        <button id="btnAdmin" onclick="toggleAdmin()">Mod Guru / Admin: TUTUP</button>
-        <button class="pdf-btn" onclick="window.print()">Muat Turun PDF</button>
+        <button id="btnAdmin" type="button" onclick="toggleAdmin()">Mod Guru / Admin: TUTUP</button>
+        <button class="pdf-btn" type="button" onclick="window.print()">Muat Turun PDF</button>
       </div>
     </div>
   </div>
 
   <main class="container">
-    <section id="adminPanel" class="admin-panel" aria-label="Catatan Guru dan Admin">
-      <h3>Catatan Rujukan Guru / Admin</h3>
+    <section id="adminPanel" class="admin-panel no-print" aria-label="Catatan Guru dan Admin">
+      <h3>Catatan Rujukan Guru / Admin (Untuk Pemantauan)</h3>
       <ul>
-        <li><strong>Telefon bimbit:</strong> Tidak dibenarkan dibawa murid; jika kecemasan, urusan melalui pejabat/guru bertugas.</li>
-        <li><strong>Semakan aurat &amp; kekemasan:</strong> Tudung labuh menutup siku di sisi dan bahagian perut di hadapan; anak tudung penuh; handsock wajib untuk Banat Tahun 3–6; pin/kerongsang solat disediakan.</li>
-        <li><strong>Pemantauan dulang &amp; kantin:</strong> Ikut jadual giliran basuh dulang serta pengawasan rapi semasa makan tengah hari.</li>
+        <li><strong>Telefon bimbit:</strong> Tidak dibenarkan dibawa murid; jika kecemasan, urusan melalui pejabat atau guru bertugas.</li>
+        <li><strong>Semakan aurat &amp; kekemasan:</strong> Tudung labuh menutup siku di sisi dan bahagian perut di hadapan; anak tudung penuh; <em>handsock</em> wajib untuk Banat Tahun 3–6; pin/kerongsang solat disediakan; rujukan stoking tambahan diselaraskan mengikut pekeliling rasmi sekolah.</li>
+        <li><strong>Tandas &amp; tangga:</strong> Selipar kekal di dalam tandas, elakkan beratur betul-betul di hadapan pintu tandas, dan selaraskan arah naik/turun tangga antara Aulad dan Banat.</li>
+        <li><strong>Jual beli &amp; kantin:</strong> Pastikan tanda harga jelas pada barang jualan dan pantau giliran basuh dulang semasa makan tengah hari.</li>
+        <li><strong>Rutin Transit &amp; Pulang (Selepas 3.15 petang):</strong> Pilihan A (Beli &amp; Makan Dahulu &rarr; Tukar Pakaian &rarr; Zon Transit) atau Pilihan B (Tukar Pakaian Dahulu &rarr; Beli &amp; Makan &rarr; Zon Transit). Pastikan suis lampu, kipas, dan penyaman udara ditutup sebelum pulang.</li>
       </ul>
     </section>
 
-    <div class="search-bar">
-      <input id="searchInput" type="search" placeholder="Cari peraturan (contoh: wuduk, dulang, tangga, TKRSM, handsock)..." oninput="renderRules()" />
-    </div>
+    <div class="controls-wrap">
+      <div class="search-bar">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Cari peraturan (contoh: wuduk, dulang, tangga, TKRSM, handsock, transit)..."
+          oninput="handleSearch()"
+        />
+      </div>
 
-    <div class="filter-chips" id="filterChips">
-      <span class="chip active" data-cat="all" onclick="setCat('all', this)">Semua</span>
-      <span class="chip" data-cat="rutin" onclick="setCat('rutin', this)">Harian &amp; Rutin</span>
-      <span class="chip" data-cat="adab" onclick="setCat('adab', this)">Ibadah &amp; Adab</span>
-      <span class="chip" data-cat="makan" onclick="setCat('makan', this)">Makan &amp; Jual Beli</span>
-      <span class="chip" data-cat="pakaian" onclick="setCat('pakaian', this)">Etika &amp; Pakaian</span>
+      <div class="filter-chips" id="filterChips" role="group" aria-label="Penapis Kategori">
+        <button type="button" class="chip active" data-cat="all" aria-pressed="true" onclick="setCat('all', this)">Semua</button>
+        <button type="button" class="chip" data-cat="rutin" aria-pressed="false" onclick="setCat('rutin', this)">Harian &amp; Rutin</button>
+        <button type="button" class="chip" data-cat="adab" aria-pressed="false" onclick="setCat('adab', this)">Ibadah &amp; Adab</button>
+        <button type="button" class="chip" data-cat="makan" aria-pressed="false" onclick="setCat('makan', this)">Makan &amp; Jual Beli</button>
+        <button type="button" class="chip" data-cat="pakaian" aria-pressed="false" onclick="setCat('pakaian', this)">Etika &amp; Pakaian</button>
+      </div>
     </div>
 
     <section class="rules-view">
@@ -392,17 +433,26 @@
 
       <section class="section-box">
         <h2>Etika Pemakaian &amp; Label Uniform SRAIT 2027</h2>
-        <p>Pastikan nama fail gambar di folder sama sepadan (termasuk sambungan <code>.jpeg</code> atau <code>.jpg</code>).</p>
         <div class="attire-grid">
           <div class="attire-card">
-            <img src="etika-tkrsm-2027.jpeg" alt="Etika Uniform TKRSM SRAIT 2027" />
+            <img
+              src="etika-tkrsm-2027.jpeg"
+              alt="Etika Uniform TKRSM SRAIT 2027"
+              onerror="showImgFallback(this, 'fallbackTkrsm')"
+            />
+            <div id="fallbackTkrsm" class="img-fallback">Gambar <code>etika-tkrsm-2027.jpeg</code> belum ditemui di folder root.</div>
             <h4>Uniform TKRSM (Tahun 4–6 &bull; Rabu)</h4>
             <p>Syabab/Aulad &amp; Fatayat/Banat (Aktiviti &amp; No. 3), tudung labuh menutup siku dan perut, kasut &amp; stoking hitam.</p>
           </div>
           <div class="attire-card">
-            <img src="etika-harian-pj.jpeg" alt="Etika Pakaian Harian dan PJ SRAIT 2027" />
+            <img
+              src="etika-harian-pj.jpeg"
+              alt="Etika Pakaian Harian dan PJ SRAIT 2027"
+              onerror="showImgFallback(this, 'fallbackHarian')"
+            />
+            <div id="fallbackHarian" class="img-fallback">Gambar <code>etika-harian-pj.jpeg</code> belum ditemui di folder root.</div>
             <h4>Pakaian Harian &amp; PJ</h4>
-            <p>Aulad: baju biru tidak dimasukkan (<em>untucked</em>), baju PJ ungu dimasukkan (<em>tucked in</em>). Banat: anak tudung penuh, handsock wajib (Tahun 3–6), pin solat.</p>
+            <p>Aulad: baju biru tidak dimasukkan (<em>untucked</em>), baju PJ ungu dimasukkan (<em>tucked in</em>). Banat: anak tudung penuh, <em>handsock</em> wajib (Tahun 3–6), pin solat.</p>
           </div>
         </div>
       </section>
@@ -410,7 +460,12 @@
 
     <section class="poster-flowchart section-box">
       <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px; flex-wrap:wrap;">
-        <img src="LOGO_SRAIT_hitam-removebg-preview.png" alt="Logo SRAIT" style="width:60px; height:60px; object-fit:contain;" />
+        <img
+          src="LOGO_SRAIT_hitam-removebg-preview.png"
+          alt="Logo SRAIT"
+          style="width:58px; height:58px; object-fit:contain;"
+          onerror="this.style.display='none';"
+        />
         <div>
           <h2 style="margin:0;">Poster Carta Alir Lengkap Ground Rules SRAIT 2027 (1–14)</h2>
           <p style="margin:0; color:#44504a;">Rujukan cetakan poster kelas &amp; eksport PDF (Tahun 1–6).</p>
@@ -421,72 +476,72 @@
         <div class="flow-step">
           <span class="step-badge">Langkah 1</span>
           <strong>Adab Hadir ke Sekolah</strong>
-          <p>Hadir kemas &rarr; Turun berhati-hati &rarr; Salam guru bertugas.</p>
+          <p>Hadir awal &amp; kemas &rarr; Turun kenderaan berhati-hati &rarr; Ucap salam kepada guru bertugas &rarr; Terus ke kawasan perhimpunan/kelas.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 2</span>
           <strong>Adab Menghadiri Perhimpunan</strong>
-          <p>Beratur lurus &amp; senyap &rarr; Berdiri tegak &rarr; Aminkan doa.</p>
+          <p>Beratur lurus &amp; senyap ikut kelas &rarr; Berdiri tegak &rarr; Fokus ucapan guru &rarr; Mengaminkan doa dengan tertib.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 3</span>
           <strong>Adab Kasut &amp; Barang Peribadi</strong>
-          <p>Susun di rak berlabel &rarr; Pastikan nama pada kasut &amp; botol air.</p>
+          <p>Buka/pakai kasut di hadapan rak &rarr; Susun ikut label kelas &rarr; Label nama pada kasut, botol air &amp; alat tulis.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 4</span>
           <strong>Adab Penggunaan Tangga &amp; Koridor</strong>
-          <p>Laluan sehala &rarr; Dilarang berlari &rarr; Banat di belakang Aulad.</p>
+          <p>Beratur &amp; baca Basmalah &rarr; Ikut arah anak panah / laluan sehala &rarr; Dilarang berlari &rarr; Banat di belakang Aulad.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 5</span>
           <strong>Adab Bilik Khas</strong>
-          <p>Masuk/keluar dengan izin guru &rarr; Pulangkan peralatan kemas.</p>
+          <p>Masuk/keluar dengan izin &amp; iringan guru &rarr; Jaga peralatan &rarr; Pulangkan barang ke tempat asal dalam keadaan kemas.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 6</span>
           <strong>Adab Tandas</strong>
-          <p>Pam selepas guna &rarr; Lantai kering &rarr; Buang sampah ke tong.</p>
+          <p>Selipar kekal di dalam tandas &rarr; Pam selepas guna &amp; lantai kering &rarr; Tidak buang sampah dalam lubang tandas &rarr; Jangan beratur depan pintu.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 7</span>
           <strong>Adab Berwuduk</strong>
-          <p>Jimat air &rarr; Elak memercik &rarr; Jaga aurat &amp; pakaian.</p>
+          <p>Sinsing lengan baju kemas &rarr; Gunakan air berhemah &amp; elak memercik &rarr; Jaga aurat &amp; pakaian selepas berwuduk.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 8</span>
           <strong>Adab Solat Berjemaah</strong>
-          <p>Pin/brooch &amp; handsock siap &rarr; Saf lurus &rarr; Solat khusyuk.</p>
+          <p>Sedia pin/kerongsang &amp; <em>handsock</em> &rarr; Luruskan saf &rarr; Solat khusyuk &amp; tertib tanpa bermain atau berpelukan.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 9</span>
           <strong>Adab Makan Pagi</strong>
-          <p>Beratur giliran &rarr; Duduk di tempat makan ditetapkan &rarr; Bersihkan tempat makan.</p>
+          <p>Beratur ikut giliran &rarr; Baca doa &rarr; Duduk di tempat makan ditetapkan &rarr; Bersihkan tempat makan selepas selesai.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 10</span>
           <strong>Jual Beli &amp; Urusan Wang</strong>
-          <p>Saluran sah sahaja &rarr; Wang secukupnya &rarr; Jaga dompet.</p>
+          <p>Melalui saluran sah sekolah sahaja &rarr; Semak tanda harga &rarr; Bawa wang secukupnya &amp; jaga keselamatan dompet.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 11</span>
           <strong>Makan Tengah Hari &amp; Rutin Dulang</strong>
-          <p>Doa makan &rarr; Bersihkan sisa &rarr; Basuh &amp; susun dulang ikut giliran.</p>
+          <p>Doa sebelum &amp; selepas makan &rarr; Tidak makan makanan rakan tanpa izin &rarr; Buang sisa &rarr; Basuh &amp; susun dulang ikut giliran.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 12</span>
           <strong>Adab Sosial &amp; Hormat-Menghormati</strong>
-          <p>Bahasa sopan &rarr; Tiada ejekan, pergaduhan, atau buli.</p>
+          <p>Bahasa sopan dengan guru &amp; rakan &rarr; Ketuk &amp; beri salam sebelum masuk bilik guru &rarr; Tiada ejekan atau buli.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 13</span>
           <strong>Adab Kebersihan Alam Sekitar</strong>
-          <p>Jika nampak sampah, kutip &rarr; Jaga kelas &amp; harta sekolah.</p>
+          <p>Jika nampak sampah, kutip &rarr; Kutip sampah sebelum PDPC &rarr; Jaga kebersihan kelas, tandas &amp; harta sekolah.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 14</span>
           <strong>Adab Pakaian dan Kekemasan</strong>
-          <p>Harian, PJ &amp; TKRSM patuh aurat &rarr; Tiada barang larangan/mekap/barang kemas.</p>
+          <p>Harian, PJ &amp; TKRSM patuh aurat (tudung labuh, anak tudung penuh, <em>handsock</em>) &rarr; Tiada mekap, barang kemas bernilai atau barang larangan.</p>
         </div>
       </div>
     </section>
@@ -498,29 +553,176 @@
 
   <script>
     const RULES = [
-      { no: 1, title: "Adab Hadir ke Sekolah", cat: "rutin", items: ["Hadir sebelum waktu ditetapkan dalam keadaan kemas.", "Turun kenderaan dengan berhati-hati dan ucapkan salam kepada guru bertugas."] },
-      { no: 2, title: "Adab Menghadiri Perhimpunan", cat: "adab", items: ["Beratur lurus dan senyap mengikut kelas/tahun.", "Berdiri tegak, menumpukan perhatian, serta mengaminkan doa dengan tertib."] },
-      { no: 3, title: "Adab Kasut & Barang Peribadi", cat: "rutin", items: ["Susun kasut di rak mengikut label kelas/kumpulan.", "Labelkan nama pada kasut, botol air, dan alat tulis."] },
-      { no: 4, title: "Adab Penggunaan Tangga & Koridor", cat: "rutin", items: ["Ikut laluan sehala; dilarang berlari atau memotong barisan.", "Banat berjalan di belakang Aulad bagi menjaga adab dan ikhtilat."] },
-      { no: 5, title: "Adab Bilik Khas", cat: "adab", items: ["Masuk dan keluar hanya dengan kebenaran/iringan guru.", "Jaga peralatan serta kembalikan ke tempat asal."] },
-      { no: 6, title: "Adab Tandas", cat: "adab", items: ["Pam selepas guna dan pastikan lantai kering.", "Buang tisu/sampah ke dalam tong yang disediakan."] },
-      { no: 7, title: "Adab Berwuduk", cat: "adab", items: ["Gunakan air secara berhemah dan elak memercikkan air.", "Pastikan aurat dan pakaian terjaga selepas selesai."] },
-      { no: 8, title: "Adab Solat Berjemaah", cat: "adab", items: ["Sediakan kelengkapan solat (termasuk pin/brooch tudung & handsock).", "Luruskan saf dan kekalkan khusyuk sepanjang solat."] },
-      { no: 9, title: "Adab Makan Pagi", cat: "makan", items: ["Beratur mengikut giliran tanpa berebut.", "Duduk di tempat makan yang ditetapkan dan bersihkan tempat makan selepas selesai."] },
-      { no: 10, title: "Jual Beli & Urusan Wang", cat: "makan", items: ["Urusan jual beli hanya melalui saluran yang dibenarkan sekolah.", "Bawa wang secukupnya sahaja dan jaga keselamatan dompet."] },
-      { no: 11, title: "Makan Tengah Hari & Rutin Dulang", cat: "makan", items: ["Baca doa sebelum dan selepas makan.", "Laksanakan langkah pembersihan dan giliran basuh dulang mengikut jadual."] },
-      { no: 12, title: "Adab Sosial & Hormat-Menghormati", cat: "adab", items: ["Gunakan bahasa yang sopan terhadap guru, staf, dan rakan.", "Elakkan ejekan, pergaduhan, atau buli dalam apa jua bentuk."] },
-      { no: 13, title: "Adab Kebersihan Alam Sekitar", cat: "rutin", items: ["Jika nampak sampah, kutip.", "Amalkan kebersihan kelas, kawasan sekolah, dan tidak merosakkan harta benda sekolah."] },
-      { no: 14, title: "Adab Pakaian dan Kekemasan", cat: "pakaian", items: ["Patuhi etika pakaian harian, PJ, dan TKRSM (termasuk labuh tudung, anak tudung penuh, handsock & pin solat).", "Dilarang membawa kad gambar artis, barang berbahaya, wang berlebihan, barang kemas bernilai, atau mekap ke sekolah."] }
+      {
+        no: 1,
+        title: "Adab Hadir ke Sekolah",
+        cat: "rutin",
+        items: [
+          "Hadir sebelum waktu ditetapkan dalam keadaan kemas dan bersedia untuk belajar.",
+          "Turun dari kenderaan dengan berhati-hati serta pastikan keselamatan di pintu masuk.",
+          "Ucapkan salam kepada guru bertugas dan terus menuju ke kawasan perhimpunan atau kelas."
+        ]
+      },
+      {
+        no: 2,
+        title: "Adab Menghadiri Perhimpunan",
+        cat: "adab",
+        items: [
+          "Beratur lurus dan senyap mengikut kelas serta tahun masing-masing.",
+          "Berdiri tegak, menumpukan perhatian kepada pengumuman atau tazkirah guru.",
+          "Mengaminkan doa dengan tertib dan bergerak ke kelas dalam barisan teratur."
+        ]
+      },
+      {
+        no: 3,
+        title: "Adab Kasut & Barang Peribadi",
+        cat: "rutin",
+        items: [
+          "Buka dan pakai kasut di hadapan rak kasut agar laluan tidak sesak atau terhalang.",
+          "Susun kasut dengan kemas di rak mengikut label kelas atau kumpulan.",
+          "Labelkan nama pada kasut, botol air, beg, dan alat tulis bagi mengelakkan kehilangan."
+        ]
+      },
+      {
+        no: 4,
+        title: "Adab Penggunaan Tangga & Koridor",
+        cat: "rutin",
+        items: [
+          "Beratur dan membaca Basmalah sebelum bergerak melalui tangga atau koridor.",
+          "Ikut arah anak panah dan laluan sehala; dilarang berlari, berkejaran, atau memotong barisan.",
+          "Banat berjalan di belakang Aulad bagi menjaga adab dan ikhtilat serta beri laluan kepada yang sedang turun."
+        ]
+      },
+      {
+        no: 5,
+        title: "Adab Bilik Khas",
+        cat: "adab",
+        items: [
+          "Masuk dan keluar bilik khas hanya dengan kebenaran atau iringan guru bertugas.",
+          "Gunakan peralatan dengan cermat dan jangan mengusik barang tanpa arahan.",
+          "Pastikan bilik khas kemas serta kembalikan peralatan ke tempat asal sebelum keluar."
+        ]
+      },
+      {
+        no: 6,
+        title: "Adab Tandas",
+        cat: "adab",
+        items: [
+          "Gunakan selipar yang disediakan di dalam tandas (selipar kekal di dalam tandas).",
+          "Pam tandas selepas guna, pastikan lantai kering, dan jangan buang sampah atau tisu ke dalam lubang tandas.",
+          "Elakkan beratur betul-betul di hadapan pintu tandas bagi menjaga privasi dan laluan."
+        ]
+      },
+      {
+        no: 7,
+        title: "Adab Berwuduk",
+        cat: "adab",
+        items: [
+          "Sinsing lengan baju dengan kemas sebelum mengambil wuduk.",
+          "Gunakan air secara berhemah dan elakkan memercikkan air ke lantai atau rakan.",
+          "Pastikan aurat dan pakaian sentiasa terjaga serta rapi selepas selesai berwuduk."
+        ]
+      },
+      {
+        no: 8,
+        title: "Adab Solat Berjemaah",
+        cat: "adab",
+        items: [
+          "Sediakan kelengkapan solat (termasuk pin atau kerongsang tudung dan handsock).",
+          "Luruskan dan rapatkan saf serta kekalkan kekhusyukan sepanjang solat berlangsung.",
+          "Elakkan berbual, bermain, atau sebarang perbuatan tidak tertib selepas selesai solat."
+        ]
+      },
+      {
+        no: 9,
+        title: "Adab Makan Pagi",
+        cat: "makan",
+        items: [
+          "Beratur mengikut giliran tanpa berebut atau menolak rakan.",
+          "Baca doa sebelum makan dan duduk dengan sopan di tempat makan yang ditetapkan.",
+          "Bersihkan tempat makan dan buang sisa atau pembalut ke dalam tong sampah selepas selesai."
+        ]
+      },
+      {
+        no: 10,
+        title: "Jual Beli & Urusan Wang",
+        cat: "makan",
+        items: [
+          "Urusan jual beli hanya dilakukan melalui saluran yang dibenarkan oleh pihak sekolah.",
+          "Semak tanda harga dengan teliti dan beratur dengan sabar semasa membuat bayaran.",
+          "Bawa wang secukupnya sahaja dan jaga keselamatan dompet masing-masing."
+        ]
+      },
+      {
+        no: 11,
+        title: "Makan Tengah Hari & Rutin Dulang",
+        cat: "makan",
+        items: [
+          "Baca doa sebelum dan selepas makan dengan tertib.",
+          "Bagi murid berbekal, jaga adab makan dan dilarang mengambil makanan rakan tanpa izin.",
+          "Bersihkan sisa makanan, kemudian susun dan cuci dulang mengikut jadual giliran yang ditetapkan."
+        ]
+      },
+      {
+        no: 12,
+        title: "Adab Sosial & Hormat-Menghormati",
+        cat: "adab",
+        items: [
+          "Gunakan bahasa yang sopan terhadap guru, staf sekolah, tetamu, dan rakan-rakan.",
+          "Ketuk pintu dan beri salam sebelum masuk ke bilik guru atau pejabat.",
+          "Elakkan ejekan, pergaduhan, kata-kata kesat, atau buli dalam apa jua bentuk."
+        ]
+      },
+      {
+        no: 13,
+        title: "Adab Kebersihan Alam Sekitar",
+        cat: "rutin",
+        items: [
+          "Jika nampak sampah, kutip.",
+          "Pastikan tiada sampah di bawah meja atau lantai sebelum memulakan PDPC.",
+          "Amalkan kebersihan kelas, koridor, dan kawasan sekolah serta jangan merosakkan harta benda sekolah."
+        ]
+      },
+      {
+        no: 14,
+        title: "Adab Pakaian dan Kekemasan",
+        cat: "pakaian",
+        items: [
+          "Patuhi etika pakaian harian, PJ, dan TKRSM (tudung labuh menutup siku dan perut, anak tudung penuh, handsock wajib Tahun 3–6, serta pin solat).",
+          "Dilarang membawa kad gambar artis, barang berbahaya, wang berlebihan, barang kemas bernilai, atau alat solek/mekap ke sekolah.",
+          "Pastikan pakaian, kuku, dan rambut sentiasa kemas mengikut ketetapan sekolah."
+        ]
+      }
     ];
 
     let activeCat = "all";
     let adminOpen = false;
 
+    function showImgFallback(imgEl, fallbackId) {
+      imgEl.style.display = "none";
+      const fb = document.getElementById(fallbackId);
+      if (fb) fb.style.display = "block";
+    }
+
+    function ensureRulesTabForFilter() {
+      if (document.body.classList.contains("view-poster")) {
+        setView("rules");
+      }
+    }
+
+    function handleSearch() {
+      ensureRulesTabForFilter();
+      renderRules();
+    }
+
     function setCat(cat, el) {
       activeCat = cat;
-      document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
-      el.classList.add("active");
+      document.querySelectorAll(".chip").forEach(c => {
+        const isSelected = c === el;
+        c.classList.toggle("active", isSelected);
+        c.setAttribute("aria-pressed", isSelected ? "true" : "false");
+      });
+      ensureRulesTabForFilter();
       renderRules();
     }
 
