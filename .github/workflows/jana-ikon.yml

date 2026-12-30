@@ -1,0 +1,28 @@
+name: Jana Ikon PWA
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  resize-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+
+      - name: Cipta Ikon 192x192 dan 512x512 Berlatar Putih
+        run: |
+          convert LOGO_SRAIT_hitam-removebg-preview.png -background white -alpha remove -alpha off -resize 420x420 -gravity center -extent 512x512 icon-512x512.png
+          convert LOGO_SRAIT_hitam-removebg-preview.png -background white -alpha remove -alpha off -resize 156x156 -gravity center -extent 192x192 icon-192x192.png
+
+      - name: Simpan ke GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add icon-192x192.png icon-512x512.png
+          git commit -m "Jana ikon 192x192 dan 512x512 berlatar putih" || exit 0
+          git push
