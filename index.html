@@ -401,11 +401,11 @@
     <section id="adminPanel" class="admin-panel no-print" aria-label="Catatan Guru dan Admin">
       <h3>Catatan Rujukan Guru / Admin (Untuk Pemantauan)</h3>
       <ul>
-        <li><strong>Telefon bimbit:</strong> Tidak dibenarkan dibawa murid; jika kecemasan, urusan melalui pejabat atau guru bertugas.</li>
-        <li><strong>Semakan aurat &amp; kekemasan:</strong> Tudung labuh menutup siku di sisi dan bahagian perut di hadapan; anak tudung penuh; <em>handsock</em> wajib untuk Banat Tahun 3–6; pin/kerongsang solat disediakan; rujukan stoking tambahan diselaraskan mengikut pekeliling rasmi sekolah.</li>
-        <li><strong>Tandas &amp; tangga:</strong> Selipar kekal di dalam tandas, elakkan beratur betul-betul di hadapan pintu tandas, dan selaraskan arah naik/turun tangga antara Aulad dan Banat.</li>
-        <li><strong>Jual beli &amp; kantin:</strong> Pastikan tanda harga jelas pada barang jualan dan pantau giliran basuh dulang semasa makan tengah hari.</li>
-        <li><strong>Rutin Transit &amp; Pulang (Selepas 3.15 petang):</strong> Pilihan A (Beli &amp; Makan Dahulu &rarr; Tukar Pakaian &rarr; Zon Transit) atau Pilihan B (Tukar Pakaian Dahulu &rarr; Beli &amp; Makan &rarr; Zon Transit). Pastikan suis lampu, kipas, dan penyaman udara ditutup sebelum pulang.</li>
+        <li><strong>Sesi Makan Pagi (Tahap 1: Tahun 1–2 | Tahap 2: Tahun 3–6):</strong> Pilihan 1 (RM2.50 harian/bulanan kepada Pembantu Am; bulanan ada kumpulan tetap, harian bentuk kumpulan baharu &amp; giliran basuh dulang ikut arahan Pembantu Am). Pilihan 2 (bekal sendiri; kemas bekas &amp; bersihkan tempat makan).</li>
+        <li><strong>Sesi Makan Tengah Hari:</strong> Makanan pihak sekolah sahaja; ketua kumpulan urus tambah nasi/lauk (sekali sahaja) &amp; basuh dulang; semua ahli bersihkan kawasan makan.</li>
+        <li><strong>Dulang &amp; Adab (C &amp; D):</strong> Satu dulang berkumpulan; tidak tinggal dulang selagi semua belum habis/selesai; zikir &amp; doa makan, jilat jari, kutip sisa tangan kiri, basuh cawan, dan murid tidak sihat/keperluan mendesak minta kebenaran guru.</li>
+        <li><strong>Telefon bimbit &amp; aurat:</strong> Tidak dibenarkan dibawa murid; tudung labuh menutup siku &amp; perut, anak tudung penuh, <em>handsock</em> wajib Banat Tahun 3–6, pin solat.</li>
+        <li><strong>Rutin Transit &amp; Pulang (Selepas 3.15 petang):</strong> Pilihan A (Beli &amp; Makan Dahulu &rarr; Tukar Pakaian &rarr; Zon Transit) atau Pilihan B (Tukar Pakaian Dahulu &rarr; Beli &amp; Makan &rarr; Zon Transit). Tutup suis lampu, kipas &amp; penyaman udara sebelum pulang.</li>
       </ul>
     </section>
 
@@ -414,7 +414,7 @@
         <input
           id="searchInput"
           type="search"
-          placeholder="Cari peraturan (contoh: wuduk, dulang, tangga, TKRSM, handsock, transit)..."
+          placeholder="Cari peraturan (contoh: wuduk, dulang, tangga, TKRSM, handsock, RM2.50)..."
           oninput="handleSearch()"
         />
       </div>
@@ -516,7 +516,7 @@
         <div class="flow-step">
           <span class="step-badge">Langkah 9</span>
           <strong>Adab Makan Pagi</strong>
-          <p>Beratur ikut giliran &rarr; Baca doa &rarr; Duduk di tempat makan ditetapkan &rarr; Bersihkan tempat makan selepas selesai.</p>
+          <p>Tahap 1 &amp; 2 &rarr; Sekolah (RM2.50 bulanan/harian) atau bekal &rarr; Satu dulang, basuh tangan &amp; doa &rarr; Tidak tinggal dulang &rarr; Bersihkan tempat makan.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 10</span>
@@ -526,7 +526,7 @@
         <div class="flow-step">
           <span class="step-badge">Langkah 11</span>
           <strong>Makan Tengah Hari &amp; Rutin Dulang</strong>
-          <p>Doa sebelum &amp; selepas makan &rarr; Tidak makan makanan rakan tanpa izin &rarr; Buang sisa &rarr; Basuh &amp; susun dulang ikut giliran.</p>
+          <p>Makanan sekolah sahaja &rarr; Ketua urus tambah (1x) &amp; basuh dulang &rarr; Tidak tinggal rakan &rarr; Zikir/doa, jilat jari, kutip sisa &amp; bersih kawasan.</p>
         </div>
         <div class="flow-step">
           <span class="step-badge">Langkah 12</span>
@@ -638,9 +638,11 @@
         title: "Adab Makan Pagi",
         cat: "makan",
         items: [
-          "Beratur mengikut giliran tanpa berebut atau menolak rakan.",
-          "Baca doa sebelum makan dan duduk dengan sopan di tempat makan yang ditetapkan.",
-          "Bersihkan tempat makan dan buang sisa atau pembalut ke dalam tong sampah selepas selesai."
+          "Pembahagian sesi: Tahap 1 (Tahun 1 dan Tahun 2) serta Tahap 2 (Tahun 3, Tahun 4, Tahun 5 dan Tahun 6).",
+          "Pilihan 1 (Makanan disediakan pihak sekolah): Bayaran RM2.50 secara harian atau bulanan kepada Pembantu Am; makan bersama kumpulan dalam satu dulang di kawasan ditetapkan dan basuh dulang selepas digunakan. Murid bayar bulanan diberikan kumpulan makan pagi, manakala yang harian membentuk kumpulan baharu dengan arahan Pembantu Am yang juga menentukan giliran basuh dulang.",
+          "Pilihan 2 (Bekal makanan sendiri): Makan di kawasan yang ditetapkan, bertanggungjawab mengemas bekas makanan, dan membersihkan tempat makan.",
+          "Peraturan dulang & adab: Semua ahli makan bersama dalam satu dulang, tidak meninggalkan dulang selagi semua belum habis makan, tidak meninggalkan rakan menghabiskan makanan seorang diri, ambil tambah mengikut kemampuan, dan murid tidak sihat/keperluan mendesak perlu meminta kebenaran guru.",
+          "Adab makan & minum: Basuh tangan secara tertib sebelum dan selepas makan, duduk mengikut kumpulan (aulad amalkan duduk makan ikut sunnah), baca zikir dan doa makan, makan tidak gelojoh/bermain/mengganggu, amalkan adab termasuk menjilat jari selepas makan, kutip sisa dengan tangan kiri selepas semua selesai, basuh tangan/dulang setelah kebenaran guru bila diperlukan, ambil air & basuh cawan teratur, beratur bila diarahkan, baca zikir & doa selepas makan, dan pastikan tempat makan bersih."
         ]
       },
       {
@@ -658,9 +660,11 @@
         title: "Makan Tengah Hari & Rutin Dulang",
         cat: "makan",
         items: [
-          "Baca doa sebelum dan selepas makan dengan tertib.",
-          "Bagi murid berbekal, jaga adab makan dan dilarang mengambil makanan rakan tanpa izin.",
-          "Bersihkan sisa makanan, kemudian susun dan cuci dulang mengikut jadual giliran yang ditetapkan."
+          "Semua murid makan makanan yang disediakan pihak sekolah sahaja.",
+          "Makan dalam kumpulan masing-masing serta mematuhi jadual makan dan jadual tugasan membasuh dulang.",
+          "Ketua kumpulan bertugas menguruskan penambahan nasi dan lauk serta membasuh dulang; penambahan makanan dibenarkan sekali sahaja.",
+          "Peraturan dulang & adab: Semua ahli makan bersama dalam satu dulang, tidak meninggalkan dulang selagi semua belum habis makan, tidak meninggalkan rakan menghabiskan makanan seorang diri, ambil tambah ikut kemampuan, dan minta kebenaran guru jika tidak sihat/keperluan mendesak.",
+          "Adab & pembersihan: Basuh tangan sebelum dan selepas makan, duduk mengikut kumpulan (aulad ikut sunnah), baca zikir & doa makan, makan tertib tanpa gelojoh/bergurau keterlaluan, amalkan adab termasuk menjilat jari, kutip sisa dengan tangan kiri selepas semua selesai, basuh cawan teratur, beratur, baca zikir & doa selepas makan, dan semua ahli bertanggungjawab membersihkan kawasan makan."
         ]
       },
       {
